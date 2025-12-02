@@ -1,0 +1,87 @@
+
+.blog-section { 
+    background: linear-gradient(30deg, #007bff 50%, #0056b3 50%);
+    min-height: 105vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.wave { 
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z' fill='%23ffffff'/%3E%3C/svg%3E");
+}
+.card-hero { 
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 20px;
+}
+.book-card { 
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.btn-download { 
+    background: linear-gradient(135deg, #6f42c1 0%, #8b5cf6 100%);
+}
+
+
+.line {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    display: block;
+}
+
+
+.footer {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 30px 0;
+            text-align: center;
+        }
+        .footer .social-icons a {
+            color: #ffffff;
+            margin: 0 10px;
+            font-size: 20px;
+        }
+        .footer .social-icons a:hover {
+            color: #bdc3c7;
+        }
+        .footer-bottom {
+            background-color: #34495e;
+            padding: 10px 0;
+            color: #ffffff;
+            font-size: 14px;
+        }
+        .footer-bottom .links a {
+            color: #bdc3c7;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .footer-bottom .links a:hover {
+            color: #ffffff;
+        }
+        .copyright {
+            margin-top: 5px;
+        }
+
+        .footer-links img {
+            width: 18px;
+            height: 18px;
+            vertical-align: middle;
+            background-color: #ccc;
+            height: 25px;
+            width: 25px;
+            border-radius: 50%;
+}
+
+
+
+
+
+
